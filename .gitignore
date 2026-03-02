@@ -1,0 +1,13 @@
+bin/
+obj/
+.vs/
+*.user
+*.suo
+*.pfx
+*.pubxml
+appsettings.Development.json
+appsettings.Local.json
+secrets.json
+.env
+.env.local
+ReadMe.*
